@@ -1,8 +1,6 @@
 # North Pacific primary production figure code
 
-This repository contains the Python notebooks for reproducing the figures in
-Adiwira et al., “Vertical structure reveals region-dependent biases in
-satellite- and float-based primary production estimates in the North Pacific.”
+This repository contains the Python notebooks for reproducing the figures in Adiwira et al. (under review), “Vertical structure reveals region-dependent biases in satellite- and float-based primary production estimates in the North Pacific.”
 
 ## Notebooks
 
